@@ -50,14 +50,14 @@ export default function FleetSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="group bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-[#D4A017]/50 transition-all hover:-translate-y-1"
+              className="group bg-white/[0.06] border border-white/10 rounded-3xl overflow-hidden hover:border-[#D4AF37]/70 transition-all duration-500 hover:-translate-y-2 shadow-2xl"
             >
-              <div className="relative h-44 overflow-hidden bg-white/5">
+              <div className="relative h-52 overflow-hidden bg-[#F3E5CE]/10">
                 <img
                   src={image}
                   alt={`${name} – ${model}`}
                   loading="lazy"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-contain group-hover:scale-[1.06] transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#101828]/80 to-transparent" />
                 <div className="absolute bottom-3 left-3">

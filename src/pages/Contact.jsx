@@ -47,7 +47,7 @@ export default function Contact() {
     <div className="pt-20">
       <div className="relative h-64 overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1920&q=80"
+          src="/images/fort.jpg"
           alt="Contact Pallavi Tour and Travels Jaisalmer"
           className="w-full h-full object-cover"
         />

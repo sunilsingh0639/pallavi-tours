@@ -10,7 +10,7 @@ export default function Services() {
     <div className="pt-20">
       <div className="relative h-64 overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1920&q=80"
+          src="/images/kuldhara.jpg"
           alt="Jaisalmer Taxi Services"
           className="w-full h-full object-cover"
         />

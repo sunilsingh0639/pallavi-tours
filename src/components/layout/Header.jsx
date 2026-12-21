@@ -29,7 +29,7 @@ export default function Header() {
   useEffect(() => setMenuOpen(false), [pathname]);
 
   const isHome = pathname === '/';
-  const headerBg = scrolled || !isHome ? 'bg-[#101828]/95 backdrop-blur-md shadow-lg' : 'bg-transparent';
+  const headerBg = scrolled || !isHome ? 'bg-[#101820]/95 backdrop-blur-xl shadow-lg border-b border-[#D4AF37]/10' : 'bg-gradient-to-b from-[#101820]/70 to-transparent';
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
@@ -58,12 +58,12 @@ export default function Header() {
       <nav className={`transition-all duration-300 ${headerBg}`}>
         <div className="container-custom flex items-center justify-between py-3">
           <Link to="/" className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-full bg-[#D4A017] flex items-center justify-center">
+            <div className="w-11 h-11 rounded-full gradient-gold flex items-center justify-center shadow-lg shadow-[#D4AF37]/20">
               <span className="text-[#101828] font-bold text-lg font-serif">P</span>
             </div>
             <div>
               <div className="text-white font-bold text-sm leading-tight font-serif">Pallavi Tour</div>
-              <div className="text-[#D4A017] text-xs">& Travels</div>
+              <div className="text-[#D4AF37] text-xs">& Travels</div>
             </div>
           </Link>
 

@@ -19,7 +19,7 @@ export default function About() {
       {/* Page Banner */}
       <div className="relative h-64 md:h-80 overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1599661046289-e31897846e41?w=1920&q=80"
+          src="/images/fort.jpg"
           alt="Jaisalmer Fort – About Pallavi Tour and Travels"
           className="w-full h-full object-cover"
         />
@@ -80,7 +80,7 @@ export default function About() {
             >
               <div className="relative">
                 <img
-                  src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=800&q=80"
+                  src="/images/dunes.jpg"
                   alt="Sam Sand Dunes – Jaisalmer Desert Safari"
                   className="rounded-2xl w-full h-80 object-cover"
                 />

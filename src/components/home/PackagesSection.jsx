@@ -6,7 +6,7 @@ import { WHATSAPP_URL } from '../../data/company';
 
 export default function PackagesSection() {
   return (
-    <section className="section-padding bg-gradient-to-b from-[#F5E6CC]/40 to-[#FFFCF5]">
+    <section className="section-padding bg-gradient-to-b from-[#F3E5CE]/70 via-[#FFFAF1] to-[#FFFAF1]">
       <div className="container-custom">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -29,7 +29,7 @@ export default function PackagesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="group bg-white rounded-2xl overflow-hidden border border-gray-100 hover:shadow-xl transition-all hover:-translate-y-1"
+              className="group bg-white rounded-[1.75rem] overflow-hidden premium-card transition-all duration-500 hover:-translate-y-2"
             >
               <div className="relative h-44 overflow-hidden">
                 <img

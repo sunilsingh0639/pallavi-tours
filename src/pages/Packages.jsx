@@ -9,7 +9,7 @@ export default function Packages() {
     <div className="pt-20">
       <div className="relative h-64 overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1920&q=80"
+          src="/images/dunes.jpg"
           alt="Jaisalmer Tour Packages"
           className="w-full h-full object-cover"
         />

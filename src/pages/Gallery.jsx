@@ -27,7 +27,7 @@ export default function Gallery() {
     <div className="pt-20">
       <div className="relative h-64 overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1599661046289-e31897846e41?w=1920&q=80"
+          src="/images/fort.jpg"
           alt="Jaisalmer Gallery"
           className="w-full h-full object-cover"
         />

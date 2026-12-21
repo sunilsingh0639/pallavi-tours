@@ -39,7 +39,7 @@ export default function FloatingButtons() {
       </div>
 
       {/* Mobile bottom bar */}
-      <div className="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-[#101828] border-t border-white/10 flex">
+      <div className="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-[#101820]/98 backdrop-blur-xl border-t border-[#D4AF37]/30 flex shadow-[0_-10px_30px_rgba(16,24,32,.18)]">
         <a href={`tel:${COMPANY.phone}`}
           className="flex-1 flex flex-col items-center justify-center py-3 text-white hover:bg-white/10 transition-colors">
           <Phone size={18} />

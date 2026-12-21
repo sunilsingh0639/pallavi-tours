@@ -66,7 +66,7 @@ export default function BookingForm() {
   const showReturn = tripType === 'Customized Tour';
 
   return (
-    <section className="relative z-20 -mt-16 pb-8 px-4">
+    <section className="relative z-20 -mt-14 pb-10 px-4">
       <div className="max-w-5xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

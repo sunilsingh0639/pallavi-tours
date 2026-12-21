@@ -37,7 +37,7 @@ const ATTRACTIONS = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#101828] text-white">
+    <footer className="bg-[#101820] text-white sand-pattern">
       {/* Decorative top border */}
       <div className="h-1 bg-gradient-to-r from-transparent via-[#D4A017] to-transparent" />
 

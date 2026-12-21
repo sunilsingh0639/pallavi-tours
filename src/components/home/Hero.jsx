@@ -16,7 +16,7 @@ export default function Hero() {
   const slide = HERO_SLIDES[current];
 
   return (
-    <section className="relative h-screen min-h-[600px] overflow-hidden">
+    <section className="relative min-h-[620px] h-[88vh] max-h-[820px] overflow-hidden">
       {/* Background Slides with Ken Burns zoom */}
       <AnimatePresence mode="wait">
         <motion.div
@@ -31,7 +31,7 @@ export default function Hero() {
       </AnimatePresence>
 
       {/* Layered gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-[#101828]/75 via-[#101828]/45 to-[#101828]/85" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#101820]/90 via-[#101820]/55 to-[#101820]/25" />
 
       {/* Subtle dot pattern */}
       <div
@@ -53,8 +53,8 @@ export default function Hero() {
             transition={{ duration: 0.85, ease: 'easeOut' }}
           >
             {/* Badge */}
-            <div className="inline-flex items-center gap-2 bg-[#D4A017]/20 border border-[#D4A017]/50 text-[#D4A017] px-4 py-1.5 rounded-full text-sm font-medium mb-6">
-              <span className="w-2 h-2 bg-[#D4A017] rounded-full animate-pulse" />
+            <div className="inline-flex items-center gap-2 bg-[#D4AF37]/20 border border-[#D4AF37]/50 text-[#F6D46A] px-4 py-1.5 rounded-full text-sm font-medium mb-6">
+              <span className="w-2 h-2 bg-[#D4AF37] rounded-full animate-pulse" />
               Premium Taxi Service in Jaisalmer
             </div>
 

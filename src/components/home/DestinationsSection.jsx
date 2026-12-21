@@ -9,7 +9,7 @@ const FEATURED = DESTINATIONS.slice(0, 6);
 
 export default function DestinationsSection() {
   return (
-    <section className="section-padding bg-[#FFFCF5]">
+    <section className="section-padding sand-pattern bg-[#FFFAF1]">
       <div className="container-custom">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -32,7 +32,9 @@ export default function DestinationsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="group relative rounded-2xl overflow-hidden h-72 cursor-pointer"
+              className={`group relative rounded-[1.75rem] overflow-hidden cursor-pointer premium-card ${
+                i === 0 || i === 3 ? 'h-[22rem] lg:h-[26rem]' : 'h-[22rem]'
+              } ${i === 0 ? 'lg:col-span-2' : ''}`}
             >
               <img
                 src={image}

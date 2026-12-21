@@ -14,7 +14,7 @@ export default function Fleet() {
     <div className="pt-20">
       <div className="relative h-64 overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1920&q=80"
+          src="/images/suv.jpg"
           alt="Jaisalmer Taxi Fleet"
           className="w-full h-full object-cover"
         />
