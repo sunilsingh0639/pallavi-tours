@@ -1,7 +1,7 @@
 export const COMPANY = {
   name: 'Pallavi Tour and Travels',
-  tagline: 'Explore Rajasthan With Comfort & Confidence',
-  description: 'Your trusted travel partner for premium taxi services, tour packages, and memorable journeys across Jaisalmer and Rajasthan.',
+  tagline: 'Discover the Golden City of Jaisalmer',
+  description: 'Your trusted taxi and travel partner for Jaisalmer local sightseeing, desert safari, airport transfers, and unforgettable Jaisalmer experiences.',
   phone: '+91-9829098290',
   phone2: '+91-9414761999',
   whatsapp: '919829098290',
