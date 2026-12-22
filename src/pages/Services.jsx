@@ -10,7 +10,7 @@ export default function Services() {
     <div className="pt-20">
       <div className="relative h-64 overflow-hidden">
         <img
-          src="/images/kuldhara.jpg"
+          src="/images/kuldhara.webp"
           alt="Jaisalmer Taxi Services"
           className="w-full h-full object-cover"
         />
@@ -19,7 +19,7 @@ export default function Services() {
           <div>
             <p className="text-[#D4A017] text-sm font-semibold uppercase tracking-widest mb-2">What We Offer</p>
             <h1 className="text-4xl md:text-5xl font-bold text-white">Jaisalmer Taxi Services</h1>
-            <p className="text-white/70 mt-2 text-sm">Local Sightseeing • Desert Safari • Airport & Railway Transfers</p>
+            <p className="text-white/70 mt-2 text-sm">Local Sightseeing â€¢ Desert Safari â€¢ Airport & Railway Transfers</p>
           </div>
         </div>
       </div>
@@ -33,7 +33,7 @@ export default function Services() {
             className="text-center mb-12"
           >
             <p className="text-gray-500 max-w-2xl mx-auto">
-              Pallavi Tour and Travels provides dedicated taxi services exclusively in Jaisalmer — covering every attraction, transfer, and desert adventure the Golden City has to offer.
+              Pallavi Tour and Travels provides dedicated taxi services exclusively in Jaisalmer â€” covering every attraction, transfer, and desert adventure the Golden City has to offer.
             </p>
           </motion.div>
 

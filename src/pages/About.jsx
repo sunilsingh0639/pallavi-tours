@@ -19,8 +19,8 @@ export default function About() {
       {/* Page Banner */}
       <div className="relative h-64 md:h-80 overflow-hidden">
         <img
-          src="/images/fort.jpg"
-          alt="Jaisalmer Fort – About Pallavi Tour and Travels"
+          src="/images/fort.webp"
+          alt="Jaisalmer Fort â€“ About Pallavi Tour and Travels"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-[#101828]/70" />
@@ -50,7 +50,7 @@ export default function About() {
                 Pallavi Tour and Travels is a premier taxi and travel service provider based in Jaisalmer, Rajasthan. We specialize in providing comfortable, reliable, and affordable taxi services exclusively for tourists and travellers exploring the Golden City of Jaisalmer.
               </p>
               <p className="text-gray-600 leading-relaxed mb-4">
-                Our team of experienced and knowledgeable local drivers ensures that every journey is safe, comfortable, and memorable. Whether you're visiting Jaisalmer Fort, heading to Sam Sand Dunes for a desert safari, exploring Kuldhara Village, or visiting Tanot Mata Temple — we have the perfect vehicle and service for you.
+                Our team of experienced and knowledgeable local drivers ensures that every journey is safe, comfortable, and memorable. Whether you're visiting Jaisalmer Fort, heading to Sam Sand Dunes for a desert safari, exploring Kuldhara Village, or visiting Tanot Mata Temple â€” we have the perfect vehicle and service for you.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
                 We take pride in our deep understanding of Jaisalmer's culture, heritage, and tourist attractions, allowing us to provide personalized travel experiences that go beyond just transportation.
@@ -80,8 +80,8 @@ export default function About() {
             >
               <div className="relative">
                 <img
-                  src="/images/dunes.jpg"
-                  alt="Sam Sand Dunes – Jaisalmer Desert Safari"
+                  src="/images/dunes.webp"
+                  alt="Sam Sand Dunes â€“ Jaisalmer Desert Safari"
                   className="rounded-2xl w-full h-80 object-cover"
                 />
                 <div className="absolute -bottom-4 -left-4 bg-[#D4A017] text-[#101828] p-4 rounded-xl shadow-lg">

@@ -14,7 +14,7 @@ export default function Fleet() {
     <div className="pt-20">
       <div className="relative h-64 overflow-hidden">
         <img
-          src="/images/suv.jpg"
+          src="/images/suv.webp"
           alt="Jaisalmer Taxi Fleet"
           className="w-full h-full object-cover"
         />
@@ -23,7 +23,7 @@ export default function Fleet() {
           <div>
             <p className="text-[#D4A017] text-sm font-semibold uppercase tracking-widest mb-2">Vehicles</p>
             <h1 className="text-4xl md:text-5xl font-bold text-white">Our Fleet</h1>
-            <p className="text-white/70 mt-2 text-sm">Sedan • SUV • Innova Crysta • Tempo Traveller</p>
+            <p className="text-white/70 mt-2 text-sm">Sedan â€¢ SUV â€¢ Innova Crysta â€¢ Tempo Traveller</p>
           </div>
         </div>
       </div>
@@ -59,7 +59,7 @@ export default function Fleet() {
                 <div className="relative h-48 overflow-hidden">
                   <img
                     src={image}
-                    alt={`${name} – ${model} – Jaisalmer Taxi`}
+                    alt={`${name} â€“ ${model} â€“ Jaisalmer Taxi`}
                     loading="lazy"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />

@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Phone, Mail, MessageCircle, Menu, X, ChevronDown } from 'lucide-react';
+import { Phone, Mail, MessageCircle, Menu, X } from 'lucide-react';
 import { COMPANY, WHATSAPP_URL } from '../../data/company';
 
 const NAV_LINKS = [
@@ -26,7 +26,6 @@ export default function Header() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  useEffect(() => setMenuOpen(false), [pathname]);
 
   const isHome = pathname === '/';
   const headerBg = scrolled || !isHome ? 'bg-[#101820]/95 backdrop-blur-xl shadow-lg border-b border-[#D4AF37]/10' : 'bg-gradient-to-b from-[#101820]/70 to-transparent';
@@ -106,6 +105,7 @@ export default function Header() {
               <div className="container-custom py-4 flex flex-col gap-1">
                 {NAV_LINKS.map(({ label, to }) => (
                   <NavLink key={to} to={to} end={to === '/'}
+                    onClick={() => setMenuOpen(false)}
                     className={({ isActive }) =>
                       `px-4 py-2.5 rounded-lg text-sm font-medium ${isActive ? 'bg-[#D4A017]/20 text-[#D4A017]' : 'text-white/90 hover:bg-white/10'}`
                     }>

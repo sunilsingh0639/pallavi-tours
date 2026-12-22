@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Clock, MapPin, CheckCircle, ArrowRight } from 'lucide-react';
+import { Clock, MapPin, CheckCircle } from 'lucide-react';
 import { PACKAGES } from '../data/index';
 import { WHATSAPP_URL } from '../data/company';
 
@@ -9,7 +9,7 @@ export default function Packages() {
     <div className="pt-20">
       <div className="relative h-64 overflow-hidden">
         <img
-          src="/images/dunes.jpg"
+          src="/images/dunes.webp"
           alt="Jaisalmer Tour Packages"
           className="w-full h-full object-cover"
         />
@@ -18,7 +18,7 @@ export default function Packages() {
           <div>
             <p className="text-[#D4A017] text-sm font-semibold uppercase tracking-widest mb-2">Travel Packages</p>
             <h1 className="text-4xl md:text-5xl font-bold text-white">Jaisalmer Tour Packages</h1>
-            <p className="text-white/70 mt-2 text-sm">Sightseeing • Desert Safari • Heritage Tours</p>
+            <p className="text-white/70 mt-2 text-sm">Sightseeing â€¢ Desert Safari â€¢ Heritage Tours</p>
           </div>
         </div>
       </div>
@@ -32,12 +32,12 @@ export default function Packages() {
             className="text-center mb-12"
           >
             <p className="text-gray-500 max-w-2xl mx-auto">
-              Explore Jaisalmer with our carefully curated tour packages — from one-day sightseeing to multi-day desert adventures. All packages are exclusively focused on Jaisalmer and its surrounding attractions.
+              Explore Jaisalmer with our carefully curated tour packages â€” from one-day sightseeing to multi-day desert adventures. All packages are exclusively focused on Jaisalmer and its surrounding attractions.
             </p>
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {PACKAGES.map(({ id, name, duration, destinations, highlights, inclusions, exclusions, image, priceNote }, i) => (
+            {PACKAGES.map(({ id, name, duration, destinations, highlights, inclusions, image, priceNote }, i) => (
               <motion.div
                 key={id}
                 initial={{ opacity: 0, y: 30 }}
@@ -49,7 +49,7 @@ export default function Packages() {
                 <div className="relative h-56 overflow-hidden">
                   <img
                     src={image}
-                    alt={`${name} – Jaisalmer`}
+                    alt={`${name} â€“ Jaisalmer`}
                     loading="lazy"
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                   />
@@ -62,7 +62,7 @@ export default function Packages() {
                   <h3 className="font-bold text-[#101828] text-xl mb-2">{name}</h3>
                   <div className="flex items-start gap-1.5 text-gray-500 text-sm mb-4">
                     <MapPin size={14} className="mt-0.5 shrink-0 text-[#D4A017]" />
-                    <span>{destinations.join(' → ')}</span>
+                    <span>{destinations.join(' â†’ ')}</span>
                   </div>
 
                   <div className="grid grid-cols-2 gap-4 mb-4">

@@ -13,17 +13,6 @@ const QUICK_LINKS = [
   { label: 'Contact Us', to: '/contact' },
 ];
 
-const SERVICES_LINKS = [
-  'Jaisalmer Local Sightseeing',
-  'Airport Pickup & Drop',
-  'Railway Station Transfer',
-  'Sam Sand Dunes Safari',
-  'Tanot Mata & Longewala',
-  'Kuldhara Village Tour',
-  'Hotel Pickup & Drop',
-  'Customized Jaisalmer Tour',
-];
-
 const ATTRACTIONS = [
   'Jaisalmer Fort (Sonar Quila)',
   'Sam Sand Dunes',
@@ -51,11 +40,11 @@ export default function Footer() {
               </div>
               <div>
                 <div className="font-bold font-serif leading-tight">Pallavi Tour</div>
-                <div className="text-[#D4A017] text-xs">& Travels – Jaisalmer</div>
+                <div className="text-[#D4A017] text-xs">& Travels â€“ Jaisalmer</div>
               </div>
             </div>
             <p className="text-white/55 text-sm leading-relaxed mb-4">
-              Your trusted taxi and travel partner exclusively in Jaisalmer — the Golden City of Rajasthan. Available 24/7 for all your travel needs.
+              Your trusted taxi and travel partner exclusively in Jaisalmer â€” the Golden City of Rajasthan. Available 24/7 for all your travel needs.
             </p>
             <div className="flex gap-3">
               <a
@@ -117,9 +106,6 @@ export default function Footer() {
               <a href={`tel:${COMPANY.phone}`} className="flex items-start gap-2 text-white/55 text-sm hover:text-[#D4A017] transition-colors">
                 <Phone size={14} className="mt-0.5 shrink-0" /> {COMPANY.phone}
               </a>
-              <a href={`tel:${COMPANY.phone2}`} className="flex items-start gap-2 text-white/55 text-sm hover:text-[#D4A017] transition-colors">
-                <Phone size={14} className="mt-0.5 shrink-0" /> {COMPANY.phone2}
-              </a>
               <a href={`mailto:${COMPANY.email}`} className="flex items-start gap-2 text-white/55 text-sm hover:text-[#D4A017] transition-colors">
                 <Mail size={14} className="mt-0.5 shrink-0" /> {COMPANY.email}
               </a>
@@ -141,7 +127,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10">
         <div className="container-custom py-4 flex flex-col md:flex-row justify-between items-center gap-2 text-white/35 text-xs">
-          <p>© {new Date().getFullYear()} Pallavi Tour and Travels, Jaisalmer. All rights reserved.</p>
+          <p>Â© {new Date().getFullYear()} Pallavi Tour and Travels, Jaisalmer. All rights reserved.</p>
           <div className="flex gap-4">
             <Link to="/privacy" className="hover:text-[#D4A017] transition-colors">Privacy Policy</Link>
             <Link to="/terms" className="hover:text-[#D4A017] transition-colors">Terms & Conditions</Link>

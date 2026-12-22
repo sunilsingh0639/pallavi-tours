@@ -34,7 +34,7 @@ export default function Contact() {
     e.preventDefault();
     if (!validate()) return;
     const msg =
-      `*Contact Enquiry – Jaisalmer Taxi*\n\n` +
+      `*Contact Enquiry â€“ Jaisalmer Taxi*\n\n` +
       `Name: ${form.name}\n` +
       `Mobile: ${form.mobile}\n` +
       `Email: ${form.email || 'N/A'}\n` +
@@ -47,7 +47,7 @@ export default function Contact() {
     <div className="pt-20">
       <div className="relative h-64 overflow-hidden">
         <img
-          src="/images/fort.jpg"
+          src="/images/fort.webp"
           alt="Contact Pallavi Tour and Travels Jaisalmer"
           className="w-full h-full object-cover"
         />
@@ -56,7 +56,7 @@ export default function Contact() {
           <div>
             <p className="text-[#D4A017] text-sm font-semibold uppercase tracking-widest mb-2">Get In Touch</p>
             <h1 className="text-4xl md:text-5xl font-bold text-white">Contact Us</h1>
-            <p className="text-white/70 mt-2 text-sm">Jaisalmer Taxi Booking – Available 24/7</p>
+            <p className="text-white/70 mt-2 text-sm">Jaisalmer Taxi Booking â€“ Available 24/7</p>
           </div>
         </div>
       </div>
@@ -75,7 +75,6 @@ export default function Contact() {
 
               {[
                 { icon: Phone, label: 'Primary Phone', value: COMPANY.phone, href: `tel:${COMPANY.phone}` },
-                { icon: Phone, label: 'Alternate Phone', value: COMPANY.phone2, href: `tel:${COMPANY.phone2}` },
                 { icon: Mail, label: 'Email', value: COMPANY.email, href: `mailto:${COMPANY.email}` },
                 { icon: MapPin, label: 'Address', value: COMPANY.address },
                 { icon: Clock, label: 'Availability', value: COMPANY.hours },
@@ -198,7 +197,7 @@ export default function Contact() {
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Pallavi Tour and Travels – Jaisalmer Location"
+              title="Pallavi Tour and Travels â€“ Jaisalmer Location"
             />
           </motion.div>
         </div>

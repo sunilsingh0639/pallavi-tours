@@ -18,7 +18,7 @@ export default function Terms() {
           <h2 className="text-xl font-bold text-[#101828]">Contact</h2>
           <p>For any queries regarding these terms, contact us at {COMPANY.email} or {COMPANY.phone}.</p>
         </div>
-        <Link to="/" className="inline-block mt-8 text-[#D4A017] hover:underline">← Back to Home</Link>
+        <Link to="/" className="inline-block mt-8 text-[#D4A017] hover:underline">â† Back to Home</Link>
       </div>
     </div>
   );

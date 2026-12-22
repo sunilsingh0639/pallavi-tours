@@ -1,33 +1,33 @@
-// ─── HERO SLIDES ────────────────────────────────────────────────────────────
+// â”€â”€â”€ HERO SLIDES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 export const HERO_SLIDES = [
   {
-    image: '/images/fort.jpg',
+    image: '/images/fort.webp',
     title: 'Discover the Magic',
     highlight: 'of Jaisalmer',
     subtitle: 'Explore the Golden City with comfortable taxi services, breathtaking desert landscapes, and unforgettable travel experiences.',
   },
   {
-    image: '/images/dunes.jpg',
+    image: '/images/dunes.webp',
     title: 'Sam Sand Dunes &',
     highlight: 'Desert Safari',
     subtitle: 'Ride across the golden Thar Desert at sunset. Book your Sam Sand Dunes taxi with Pallavi Tour and Travels.',
   },
   {
-    image: '/images/lake.jpg',
+    image: '/images/lake.webp',
     title: 'Jaisalmer Sightseeing',
     highlight: 'Taxi Service',
     subtitle: 'Explore Jaisalmer Fort, Patwon Ki Haveli, Gadisar Lake, and every hidden gem of the Golden City with our expert drivers.',
   },
 ];
 
-// ─── TAXI SERVICES ───────────────────────────────────────────────────────────
+// â”€â”€â”€ TAXI SERVICES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 export const SERVICES = [
   {
     id: 'local-sightseeing',
     title: 'Jaisalmer Local Sightseeing',
     description: 'Explore the Golden City with our comfortable taxis. Visit Jaisalmer Fort, Patwon Ki Haveli, Gadisar Lake, and all iconic landmarks in one day.',
     icon: 'MapPin',
-    image: '/images/fort.jpg',
+    image: '/images/fort.webp',
     slug: 'local-sightseeing',
   },
   {
@@ -35,7 +35,7 @@ export const SERVICES = [
     title: 'Jaisalmer Airport Pickup & Drop',
     description: 'Timely and professional airport transfer services to and from Jaisalmer Airport. We track your flight and ensure you reach on time, every time.',
     icon: 'Plane',
-    image: '/images/fort.jpg',
+    image: '/images/fort.webp',
     slug: 'airport-transfer',
   },
   {
@@ -43,7 +43,7 @@ export const SERVICES = [
     title: 'Railway Station Pickup & Drop',
     description: 'Hassle-free pickup and drop services from Jaisalmer Railway Station. Available 24/7 for all trains arriving and departing Jaisalmer.',
     icon: 'Train',
-    image: '/images/lake.jpg',
+    image: '/images/lake.webp',
     slug: 'railway-transfer',
   },
   {
@@ -51,7 +51,7 @@ export const SERVICES = [
     title: 'Sam Sand Dunes Desert Safari',
     description: 'Comfortable transportation to Sam Sand Dunes and Khuri for an unforgettable desert safari, camel ride, and cultural evening experience.',
     icon: 'Sun',
-    image: '/images/dunes.jpg',
+    image: '/images/dunes.webp',
     slug: 'desert-safari',
   },
   {
@@ -59,7 +59,7 @@ export const SERVICES = [
     title: 'Tanot Mata & Longewala Tour',
     description: 'Visit the sacred Tanot Mata Temple and the historic Longewala War Memorial with our dedicated taxi service from Jaisalmer.',
     icon: 'Navigation',
-    image: '/images/lake.jpg',
+    image: '/images/lake.webp',
     slug: 'tanot-longewala',
   },
   {
@@ -67,7 +67,7 @@ export const SERVICES = [
     title: 'Kuldhara Village Tour',
     description: 'Explore the mysterious abandoned village of Kuldhara and Khaba Fort near Jaisalmer with our knowledgeable local drivers.',
     icon: 'Crown',
-    image: '/images/haveli.jpg',
+    image: '/images/haveli.webp',
     slug: 'kuldhara-tour',
   },
   {
@@ -75,7 +75,7 @@ export const SERVICES = [
     title: 'Hotel Pickup & Drop',
     description: 'Convenient pickup and drop services from any hotel or resort in Jaisalmer to all tourist attractions, stations, and airports.',
     icon: 'ArrowRight',
-    image: '/images/haveli.jpg',
+    image: '/images/haveli.webp',
     slug: 'hotel-transfer',
   },
   {
@@ -83,13 +83,13 @@ export const SERVICES = [
     title: 'Customized Jaisalmer Tour',
     description: 'Plan your own Jaisalmer itinerary. We provide flexible, customized taxi services tailored to your schedule and preferences.',
     icon: 'Briefcase',
-    image: '/images/kuldhara.jpg',
+    image: '/images/kuldhara.webp',
     slug: 'customized-tour',
   },
 ];
 
-// ─── VEHICLE FLEET ───────────────────────────────────────────────────────────
-// All images use desert/neutral backgrounds — no mountains or hill stations
+// â”€â”€â”€ VEHICLE FLEET â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// All images use desert/neutral backgrounds â€” no mountains or hill stations
 export const FLEET = [
   {
     id: 'sedan',
@@ -99,7 +99,7 @@ export const FLEET = [
     luggage: 2,
     ac: true,
     features: ['AC', 'Music System', 'GPS Tracking', 'First Aid Kit'],
-    image: '/images/sedan.jpg',
+    image: '/images/sedan.webp',
     priceNote: 'Contact for pricing',
   },
   {
@@ -110,7 +110,7 @@ export const FLEET = [
     luggage: 4,
     ac: true,
     features: ['AC', 'Music System', 'GPS Tracking', 'Extra Legroom', 'First Aid Kit'],
-    image: '/images/suv.jpg',
+    image: '/images/suv.webp',
     priceNote: 'Contact for pricing',
   },
   {
@@ -121,7 +121,7 @@ export const FLEET = [
     luggage: 4,
     ac: true,
     features: ['AC', 'Premium Interiors', 'GPS Tracking', 'USB Charging', 'First Aid Kit'],
-    image: '/images/crysta.jpg',
+    image: '/images/crysta.webp',
     priceNote: 'Contact for pricing',
   },
   {
@@ -132,100 +132,100 @@ export const FLEET = [
     luggage: 8,
     ac: true,
     features: ['AC', 'Push-back Seats', 'Music System', 'GPS Tracking', 'Ample Luggage Space'],
-    image: '/images/traveller.jpg',
+    image: '/images/traveller.webp',
     priceNote: 'Contact for pricing',
   },
 ];
 
-// ─── JAISALMER ATTRACTIONS ───────────────────────────────────────────────────
+// â”€â”€â”€ JAISALMER ATTRACTIONS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 export const DESTINATIONS = [
   {
     id: 'jaisalmer-fort',
     name: 'Jaisalmer Fort (Sonar Quila)',
     description: 'The magnificent Golden Fort of Jaisalmer, a UNESCO World Heritage Site built in 1156 AD. One of the largest fully preserved fortified cities in the world.',
-    image: '/images/fort.jpg',
+    image: '/images/fort.webp',
     highlights: ['UNESCO Heritage Site', 'Jain Temples', 'Royal Palace', 'Sunset Views'],
   },
   {
     id: 'sam-sand-dunes',
     name: 'Sam Sand Dunes',
     description: 'The iconic golden sand dunes of the Thar Desert, located 42 km from Jaisalmer. Perfect for camel safaris, sunset views, and desert camping.',
-    image: '/images/dunes.jpg',
+    image: '/images/dunes.webp',
     highlights: ['Camel Safari', 'Desert Camping', 'Sunset Views', 'Cultural Programs'],
   },
   {
     id: 'gadisar-lake',
     name: 'Gadisar Lake',
     description: 'A serene man-made lake built in 1367 AD, surrounded by beautiful temples, shrines, and ghats. A peaceful retreat in the heart of Jaisalmer.',
-    image: '/images/lake.jpg',
+    image: '/images/lake.webp',
     highlights: ['Boat Rides', 'Ancient Temples', 'Bird Watching', 'Photography'],
   },
   {
     id: 'patwon-ki-haveli',
     name: 'Patwon Ki Haveli',
-    description: 'The grandest of all havelis in Jaisalmer, built between 1800–1860 AD. Famous for its intricate latticework, carvings, and stunning architecture.',
-    image: '/images/haveli.jpg',
+    description: 'The grandest of all havelis in Jaisalmer, built between 1800â€“1860 AD. Famous for its intricate latticework, carvings, and stunning architecture.',
+    image: '/images/haveli.webp',
     highlights: ['Intricate Carvings', 'Museum', 'Heritage Architecture', 'Photography'],
   },
   {
     id: 'kuldhara-village',
     name: 'Kuldhara Village',
     description: 'A mysterious abandoned village near Jaisalmer, deserted overnight in 1825 by the Paliwal Brahmins. Now a protected monument with an eerie, fascinating history.',
-    image: '/images/kuldhara.jpg',
+    image: '/images/kuldhara.webp',
     highlights: ['Abandoned Village', 'Historical Mystery', 'Desert Landscape', 'Photography'],
   },
   {
     id: 'bada-bagh',
     name: 'Bada Bagh',
     description: 'A garden complex with royal cenotaphs (chhatris) of the Maharajas of Jaisalmer. Offers stunning views of the surrounding desert landscape.',
-    image: '/images/badabagh.jpg',
+    image: '/images/badabagh.webp',
     highlights: ['Royal Cenotaphs', 'Desert Views', 'Sunset Photography', 'Heritage Site'],
   },
   {
     id: 'tanot-mata-temple',
     name: 'Tanot Mata Temple',
     description: 'A sacred temple dedicated to Goddess Tanot Mata, located 120 km from Jaisalmer near the Pakistan border. Famous for its miraculous protection during the 1971 war.',
-    image: '/images/temple.jpg',
+    image: '/images/temple.webp',
     highlights: ['Sacred Temple', 'War History', 'Border Area', 'Spiritual Experience'],
   },
   {
     id: 'longewala',
     name: 'Longewala War Memorial',
     description: 'The historic site of the 1971 Battle of Longewala, immortalized in the Bollywood film "Border". Features war tanks, aircraft, and a museum.',
-    image: '/images/temple.jpg',
+    image: '/images/temple.webp',
     highlights: ['War Memorial', 'Military Museum', 'Historic Battle Site', 'Patriotic Experience'],
   },
   {
     id: 'khuri-dunes',
     name: 'Khuri Sand Dunes',
     description: 'Quieter and more authentic than Sam, Khuri offers pristine sand dunes, traditional village life, and an intimate desert experience away from the crowds.',
-    image: '/images/khuri.jpg',
+    image: '/images/khuri.webp',
     highlights: ['Pristine Dunes', 'Village Life', 'Camel Rides', 'Peaceful Atmosphere'],
   },
   {
     id: 'desert-national-park',
     name: 'Desert National Park',
     description: 'One of the largest national parks in India, home to the endangered Great Indian Bustard, desert foxes, and unique desert flora and fauna.',
-    image: '/images/khuri.jpg',
+    image: '/images/khuri.webp',
     highlights: ['Great Indian Bustard', 'Wildlife Safari', 'Desert Ecosystem', 'Bird Watching'],
   },
   {
     id: 'nathmal-ki-haveli',
     name: 'Nathmal Ki Haveli',
     description: 'A stunning 19th-century haveli built by two brothers, each constructing one half independently. Famous for its unique asymmetrical yet harmonious design.',
-    image: '/images/haveli.jpg',
+    image: '/images/haveli.webp',
     highlights: ['Unique Architecture', 'Twin Construction', 'Intricate Carvings', 'Heritage Site'],
   },
   {
     id: 'vyas-chhatri',
     name: 'Vyas Chhatri',
     description: 'The cenotaphs of the Vyas Brahmin community, offering one of the best panoramic views of Jaisalmer city and the surrounding desert at sunset.',
-    image: '/images/badabagh.jpg',
+    image: '/images/badabagh.webp',
     highlights: ['Panoramic Views', 'Sunset Point', 'Heritage Cenotaphs', 'Photography'],
   },
 ];
 
-// ─── JAISALMER TOUR PACKAGES ─────────────────────────────────────────────────
+// â”€â”€â”€ JAISALMER TOUR PACKAGES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 export const PACKAGES = [
   {
     id: 'jaisalmer-1day',
@@ -233,7 +233,7 @@ export const PACKAGES = [
     duration: '1 Day',
     destinations: ['Jaisalmer Fort', 'Patwon Ki Haveli', 'Gadisar Lake', 'Bada Bagh', 'Sam Sand Dunes'],
     highlights: ['Fort Tour', 'Haveli Visit', 'Gadisar Boat Ride', 'Desert Sunset'],
-    image: '/images/fort.jpg',
+    image: '/images/fort.webp',
     priceNote: 'Contact for pricing',
     inclusions: ['Taxi Service', 'Local Sightseeing', 'Driver Guide'],
     exclusions: ['Entry Fees', 'Meals', 'Personal Expenses'],
@@ -244,7 +244,7 @@ export const PACKAGES = [
     duration: '1 Day',
     destinations: ['Sam Sand Dunes', 'Khuri Village', 'Desert Camp'],
     highlights: ['Camel Safari', 'Sunset at Dunes', 'Cultural Program', 'Desert Camp Dinner'],
-    image: '/images/dunes.jpg',
+    image: '/images/dunes.webp',
     priceNote: 'Contact for pricing',
     inclusions: ['Taxi Transfer', 'Camel Ride', 'Cultural Program'],
     exclusions: ['Accommodation', 'Personal Expenses'],
@@ -255,7 +255,7 @@ export const PACKAGES = [
     duration: '1 Night / 2 Days',
     destinations: ['Jaisalmer Fort', 'Havelis', 'Gadisar Lake', 'Sam Sand Dunes', 'Kuldhara'],
     highlights: ['Heritage Tour', 'Desert Safari', 'Camel Ride', 'Sunset Views'],
-    image: '/images/lake.jpg',
+    image: '/images/lake.webp',
     priceNote: 'Contact for pricing',
     inclusions: ['Taxi Service', 'Sightseeing', 'Desert Safari'],
     exclusions: ['Accommodation', 'Meals', 'Entry Fees'],
@@ -266,7 +266,7 @@ export const PACKAGES = [
     duration: '2 Nights / 3 Days',
     destinations: ['Jaisalmer Fort', 'Sam Dunes', 'Kuldhara', 'Bada Bagh', 'Tanot Mata', 'Longewala'],
     highlights: ['Fort & Havelis', 'Desert Safari', 'Tanot Temple', 'Longewala Memorial'],
-    image: '/images/haveli.jpg',
+    image: '/images/haveli.webp',
     priceNote: 'Contact for pricing',
     inclusions: ['Taxi Service', 'All Sightseeing', 'Desert Safari', 'Driver Guide'],
     exclusions: ['Accommodation', 'Meals', 'Entry Fees', 'Personal Expenses'],
@@ -277,7 +277,7 @@ export const PACKAGES = [
     duration: '1 Day',
     destinations: ['Tanot Mata Temple', 'Longewala War Memorial', 'India-Pakistan Border'],
     highlights: ['Sacred Temple', 'War Memorial', 'Border Area', 'Historical Sites'],
-    image: '/images/temple.jpg',
+    image: '/images/temple.webp',
     priceNote: 'Contact for pricing',
     inclusions: ['Taxi Service', 'Driver Guide'],
     exclusions: ['Entry Fees', 'Meals', 'Personal Expenses'],
@@ -288,14 +288,14 @@ export const PACKAGES = [
     duration: 'Half Day',
     destinations: ['Kuldhara Abandoned Village', 'Khaba Fort', 'Desert Landscape'],
     highlights: ['Mysterious Village', 'Ancient Fort', 'Desert Views', 'Photography'],
-    image: '/images/kuldhara.jpg',
+    image: '/images/kuldhara.webp',
     priceNote: 'Contact for pricing',
     inclusions: ['Taxi Service', 'Driver Guide'],
     exclusions: ['Entry Fees', 'Personal Expenses'],
   },
 ];
 
-// ─── TESTIMONIALS ────────────────────────────────────────────────────────────
+// â”€â”€â”€ TESTIMONIALS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 export const TESTIMONIALS = [
   {
     id: 1,
@@ -334,11 +334,11 @@ export const TESTIMONIALS = [
   },
 ];
 
-// ─── FAQs ────────────────────────────────────────────────────────────────────
+// â”€â”€â”€ FAQs â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 export const FAQS = [
   {
     q: 'How can I book a taxi with Pallavi Tour and Travels in Jaisalmer?',
-    a: 'You can book a taxi by calling us at +91-9829098290, sending a WhatsApp message, or using the booking form on our website. We are available 24/7.',
+    a: 'You can book a taxi by calling us at +91-8696830248, sending a WhatsApp message, or using the booking form on our website. We are available 24/7.',
   },
   {
     q: 'Which taxi services are available in Jaisalmer?',
@@ -358,7 +358,7 @@ export const FAQS = [
   },
   {
     q: 'How can I get a fare estimate for Jaisalmer taxi?',
-    a: 'Contact us via phone or WhatsApp at +91-9829098290 with your trip details and we will provide you with a transparent fare estimate with no hidden charges.',
+    a: 'Contact us via phone or WhatsApp at +91-8696830248 with your trip details and we will provide you with a transparent fare estimate with no hidden charges.',
   },
   {
     q: 'What vehicle options are available for Jaisalmer tours?',
@@ -366,26 +366,26 @@ export const FAQS = [
   },
   {
     q: 'Is 24/7 taxi service available in Jaisalmer?',
-    a: 'Yes, we are available 24 hours a day, 7 days a week. You can reach us anytime via phone or WhatsApp at +91-9829098290 for early morning or late night pickups.',
+    a: 'Yes, we are available 24 hours a day, 7 days a week. You can reach us anytime via phone or WhatsApp at +91-8696830248 for early morning or late night pickups.',
   },
 ];
 
-// ─── GALLERY ─────────────────────────────────────────────────────────────────
+// â”€â”€â”€ GALLERY â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 export const GALLERY_IMAGES = [
-  { id: 1, src: '/images/fort.jpg', alt: 'Jaisalmer Fort – Sonar Quila', category: 'attractions' },
-  { id: 2, src: '/images/dunes.jpg', alt: 'Sam Sand Dunes at Sunset', category: 'desert' },
-  { id: 3, src: '/images/lake.jpg', alt: 'Gadisar Lake Jaisalmer', category: 'attractions' },
-  { id: 4, src: '/images/haveli.jpg', alt: 'Patwon Ki Haveli', category: 'attractions' },
-  { id: 5, src: '/images/khuri.jpg', alt: 'Khuri Sand Dunes', category: 'desert' },
-  { id: 6, src: '/images/sedan.jpg', alt: 'Sedan Taxi Jaisalmer', category: 'vehicles' },
-  { id: 7, src: '/images/suv.jpg', alt: 'SUV Taxi Jaisalmer', category: 'vehicles' },
-  { id: 8, src: '/images/kuldhara.jpg', alt: 'Desert Road Jaisalmer', category: 'travel' },
-  { id: 9, src: '/images/temple.jpg', alt: 'Tanot Mata Temple', category: 'attractions' },
-  { id: 10, src: '/images/fort.jpg', alt: 'Jaisalmer Heritage Tour', category: 'travel' },
-  { id: 11, src: '/images/traveller.jpg', alt: 'Tempo Traveller Group Tour', category: 'vehicles' },
-  { id: 12, src: '/images/crysta.jpg', alt: 'Innova Crysta Premium SUV', category: 'vehicles' },
-  { id: 13, src: '/images/badabagh.jpg', alt: 'Bada Bagh Cenotaphs', category: 'attractions' },
-  { id: 14, src: '/images/khuri.jpg', alt: 'Thar Desert Landscape', category: 'desert' },
-  { id: 15, src: '/images/haveli.jpg', alt: 'Nathmal Ki Haveli', category: 'attractions' },
-  { id: 16, src: '/images/temple.jpg', alt: 'Jaisalmer Sacred Temple', category: 'attractions' },
+  { id: 1, src: '/images/fort.webp', alt: 'Jaisalmer Fort â€“ Sonar Quila', category: 'attractions' },
+  { id: 2, src: '/images/dunes.webp', alt: 'Sam Sand Dunes at Sunset', category: 'desert' },
+  { id: 3, src: '/images/lake.webp', alt: 'Gadisar Lake Jaisalmer', category: 'attractions' },
+  { id: 4, src: '/images/haveli.webp', alt: 'Patwon Ki Haveli', category: 'attractions' },
+  { id: 5, src: '/images/khuri.webp', alt: 'Khuri Sand Dunes', category: 'desert' },
+  { id: 6, src: '/images/sedan.webp', alt: 'Sedan Taxi Jaisalmer', category: 'vehicles' },
+  { id: 7, src: '/images/suv.webp', alt: 'SUV Taxi Jaisalmer', category: 'vehicles' },
+  { id: 8, src: '/images/kuldhara.webp', alt: 'Desert Road Jaisalmer', category: 'travel' },
+  { id: 9, src: '/images/temple.webp', alt: 'Tanot Mata Temple', category: 'attractions' },
+  { id: 10, src: '/images/fort.webp', alt: 'Jaisalmer Heritage Tour', category: 'travel' },
+  { id: 11, src: '/images/traveller.webp', alt: 'Tempo Traveller Group Tour', category: 'vehicles' },
+  { id: 12, src: '/images/crysta.webp', alt: 'Innova Crysta Premium SUV', category: 'vehicles' },
+  { id: 13, src: '/images/badabagh.webp', alt: 'Bada Bagh Cenotaphs', category: 'attractions' },
+  { id: 14, src: '/images/khuri.webp', alt: 'Thar Desert Landscape', category: 'desert' },
+  { id: 15, src: '/images/haveli.webp', alt: 'Nathmal Ki Haveli', category: 'attractions' },
+  { id: 16, src: '/images/temple.webp', alt: 'Jaisalmer Sacred Temple', category: 'attractions' },
 ];

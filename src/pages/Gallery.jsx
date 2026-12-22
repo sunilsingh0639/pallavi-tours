@@ -27,7 +27,7 @@ export default function Gallery() {
     <div className="pt-20">
       <div className="relative h-64 overflow-hidden">
         <img
-          src="/images/fort.jpg"
+          src="/images/fort.webp"
           alt="Jaisalmer Gallery"
           className="w-full h-full object-cover"
         />
@@ -36,7 +36,7 @@ export default function Gallery() {
           <div>
             <p className="text-[#D4A017] text-sm font-semibold uppercase tracking-widest mb-2">Photos</p>
             <h1 className="text-4xl md:text-5xl font-bold text-white">Jaisalmer Gallery</h1>
-            <p className="text-white/70 mt-2 text-sm">Forts • Dunes • Havelis • Vehicles • Travel</p>
+            <p className="text-white/70 mt-2 text-sm">Forts â€¢ Dunes â€¢ Havelis â€¢ Vehicles â€¢ Travel</p>
           </div>
         </div>
       </div>
