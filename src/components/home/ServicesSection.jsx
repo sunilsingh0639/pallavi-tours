@@ -19,7 +19,7 @@ export default function ServicesSection() {
           <span className="text-[#D4A017] text-sm font-semibold uppercase tracking-widest">Our Services</span>
           <h2 className="text-3xl md:text-4xl font-bold text-[#101828] mt-2">Jaisalmer Taxi Services</h2>
           <p className="text-gray-500 mt-3 max-w-xl mx-auto">
-            From Jaisalmer Fort sightseeing to Sam Sand Dunes desert safari â€” we cover every corner of the Golden City.
+            From Jaisalmer Fort sightseeing to Sam Sand Dunes desert safari --‚¬- we cover every corner of the Golden City.
           </p>
         </motion.div>
 

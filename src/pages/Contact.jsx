@@ -34,7 +34,7 @@ export default function Contact() {
     e.preventDefault();
     if (!validate()) return;
     const msg =
-      `*Contact Enquiry â€“ Jaisalmer Taxi*\n\n` +
+      `*Contact Enquiry --‚¬-œ Jaisalmer Taxi*\n\n` +
       `Name: ${form.name}\n` +
       `Mobile: ${form.mobile}\n` +
       `Email: ${form.email || 'N/A'}\n` +
@@ -56,7 +56,7 @@ export default function Contact() {
           <div>
             <p className="text-[#D4A017] text-sm font-semibold uppercase tracking-widest mb-2">Get In Touch</p>
             <h1 className="text-4xl md:text-5xl font-bold text-white">Contact Us</h1>
-            <p className="text-white/70 mt-2 text-sm">Jaisalmer Taxi Booking â€“ Available 24/7</p>
+            <p className="text-white/70 mt-2 text-sm">Jaisalmer Taxi Booking --‚¬-œ Available 24/7</p>
           </div>
         </div>
       </div>
@@ -197,7 +197,7 @@ export default function Contact() {
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Pallavi Tour and Travels â€“ Jaisalmer Location"
+              title="Pallavi Tour and Travels --‚¬-œ Jaisalmer Location"
             />
           </motion.div>
         </div>

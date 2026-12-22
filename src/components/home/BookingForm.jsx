@@ -4,7 +4,7 @@ import { MapPin, Calendar, Clock, Users, Car, ArrowRight } from 'lucide-react';
 import { WHATSAPP_URL } from '../../data/company';
 
 const TRIP_TYPES = ['Local Sightseeing', 'Airport Transfer', 'Railway Transfer', 'Desert Safari', 'Customized Tour'];
-const VEHICLES = ['Sedan â€“ 4 Seater', 'SUV â€“ 7 Seater (Innova/Ertiga)', 'Premium SUV â€“ Innova Crysta', 'Tempo Traveller â€“ 12/16 Seater'];
+const VEHICLES = ['Sedan --‚¬-œ 4 Seater', 'SUV --‚¬-œ 7 Seater (Innova/Ertiga)', 'Premium SUV --‚¬-œ Innova Crysta', 'Tempo Traveller --‚¬-œ 12/16 Seater'];
 
 const JAISALMER_LOCATIONS = [
   'Jaisalmer City',
@@ -47,7 +47,7 @@ export default function BookingForm() {
     e.preventDefault();
     if (!validate()) return;
     const msg =
-      `*Taxi Booking Enquiry â€“ Jaisalmer*\n\n` +
+      `*Taxi Booking Enquiry --‚¬-œ Jaisalmer*\n\n` +
       `Trip Type: ${tripType}\n` +
       `Pickup: ${form.pickup}\n` +
       `Drop: ${form.drop || 'N/A'}\n` +

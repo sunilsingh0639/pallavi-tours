@@ -1,4 +1,4 @@
-// â”€â”€â”€ HERO SLIDES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ---‚¬---‚¬---‚¬ HERO SLIDES ---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬
 export const HERO_SLIDES = [
   {
     image: '/images/fort.webp',
@@ -20,7 +20,7 @@ export const HERO_SLIDES = [
   },
 ];
 
-// â”€â”€â”€ TAXI SERVICES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ---‚¬---‚¬---‚¬ TAXI SERVICES ---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬
 export const SERVICES = [
   {
     id: 'local-sightseeing',
@@ -88,8 +88,8 @@ export const SERVICES = [
   },
 ];
 
-// â”€â”€â”€ VEHICLE FLEET â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
-// All images use desert/neutral backgrounds â€” no mountains or hill stations
+// ---‚¬---‚¬---‚¬ VEHICLE FLEET ---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬
+// All images use desert/neutral backgrounds --‚¬- no mountains or hill stations
 export const FLEET = [
   {
     id: 'sedan',
@@ -99,7 +99,7 @@ export const FLEET = [
     luggage: 2,
     ac: true,
     features: ['AC', 'Music System', 'GPS Tracking', 'First Aid Kit'],
-    image: '/images/sedan.webp',
+    image: '/images/fort.webp',
     priceNote: 'Contact for pricing',
   },
   {
@@ -110,7 +110,7 @@ export const FLEET = [
     luggage: 4,
     ac: true,
     features: ['AC', 'Music System', 'GPS Tracking', 'Extra Legroom', 'First Aid Kit'],
-    image: '/images/suv.webp',
+    image: '/images/dunes.webp',
     priceNote: 'Contact for pricing',
   },
   {
@@ -121,7 +121,7 @@ export const FLEET = [
     luggage: 4,
     ac: true,
     features: ['AC', 'Premium Interiors', 'GPS Tracking', 'USB Charging', 'First Aid Kit'],
-    image: '/images/crysta.webp',
+    image: '/images/haveli.webp',
     priceNote: 'Contact for pricing',
   },
   {
@@ -132,12 +132,12 @@ export const FLEET = [
     luggage: 8,
     ac: true,
     features: ['AC', 'Push-back Seats', 'Music System', 'GPS Tracking', 'Ample Luggage Space'],
-    image: '/images/traveller.webp',
+    image: '/images/badabagh.webp',
     priceNote: 'Contact for pricing',
   },
 ];
 
-// â”€â”€â”€ JAISALMER ATTRACTIONS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ---‚¬---‚¬---‚¬ JAISALMER ATTRACTIONS ---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬
 export const DESTINATIONS = [
   {
     id: 'jaisalmer-fort',
@@ -163,7 +163,7 @@ export const DESTINATIONS = [
   {
     id: 'patwon-ki-haveli',
     name: 'Patwon Ki Haveli',
-    description: 'The grandest of all havelis in Jaisalmer, built between 1800â€“1860 AD. Famous for its intricate latticework, carvings, and stunning architecture.',
+    description: 'The grandest of all havelis in Jaisalmer, built between 1800--‚¬-œ1860 AD. Famous for its intricate latticework, carvings, and stunning architecture.',
     image: '/images/haveli.webp',
     highlights: ['Intricate Carvings', 'Museum', 'Heritage Architecture', 'Photography'],
   },
@@ -225,7 +225,7 @@ export const DESTINATIONS = [
   },
 ];
 
-// â”€â”€â”€ JAISALMER TOUR PACKAGES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ---‚¬---‚¬---‚¬ JAISALMER TOUR PACKAGES ---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬
 export const PACKAGES = [
   {
     id: 'jaisalmer-1day',
@@ -295,7 +295,7 @@ export const PACKAGES = [
   },
 ];
 
-// â”€â”€â”€ TESTIMONIALS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ---‚¬---‚¬---‚¬ TESTIMONIALS ---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬
 export const TESTIMONIALS = [
   {
     id: 1,
@@ -334,7 +334,7 @@ export const TESTIMONIALS = [
   },
 ];
 
-// â”€â”€â”€ FAQs â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ---‚¬---‚¬---‚¬ FAQs ---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬
 export const FAQS = [
   {
     q: 'How can I book a taxi with Pallavi Tour and Travels in Jaisalmer?',
@@ -370,20 +370,20 @@ export const FAQS = [
   },
 ];
 
-// â”€â”€â”€ GALLERY â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ---‚¬---‚¬---‚¬ GALLERY ---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬---‚¬
 export const GALLERY_IMAGES = [
-  { id: 1, src: '/images/fort.webp', alt: 'Jaisalmer Fort â€“ Sonar Quila', category: 'attractions' },
+  { id: 1, src: '/images/fort.webp', alt: 'Jaisalmer Fort - Sonar Quila', category: 'attractions' },
   { id: 2, src: '/images/dunes.webp', alt: 'Sam Sand Dunes at Sunset', category: 'desert' },
   { id: 3, src: '/images/lake.webp', alt: 'Gadisar Lake Jaisalmer', category: 'attractions' },
   { id: 4, src: '/images/haveli.webp', alt: 'Patwon Ki Haveli', category: 'attractions' },
   { id: 5, src: '/images/khuri.webp', alt: 'Khuri Sand Dunes', category: 'desert' },
-  { id: 6, src: '/images/sedan.webp', alt: 'Sedan Taxi Jaisalmer', category: 'vehicles' },
-  { id: 7, src: '/images/suv.webp', alt: 'SUV Taxi Jaisalmer', category: 'vehicles' },
+  { id: 6, src: '/images/fort.webp', alt: 'Jaisalmer vehicle category view - Sedan', category: 'vehicles' },
+  { id: 7, src: '/images/dunes.webp', alt: 'Jaisalmer vehicle category view - SUV', category: 'vehicles' },
   { id: 8, src: '/images/kuldhara.webp', alt: 'Desert Road Jaisalmer', category: 'travel' },
   { id: 9, src: '/images/temple.webp', alt: 'Tanot Mata Temple', category: 'attractions' },
   { id: 10, src: '/images/fort.webp', alt: 'Jaisalmer Heritage Tour', category: 'travel' },
-  { id: 11, src: '/images/traveller.webp', alt: 'Tempo Traveller Group Tour', category: 'vehicles' },
-  { id: 12, src: '/images/crysta.webp', alt: 'Innova Crysta Premium SUV', category: 'vehicles' },
+  { id: 11, src: '/images/badabagh.webp', alt: 'Jaisalmer vehicle category view - Tempo Traveller', category: 'vehicles' },
+  { id: 12, src: '/images/haveli.webp', alt: 'Jaisalmer vehicle category view - Innova Crysta', category: 'vehicles' },
   { id: 13, src: '/images/badabagh.webp', alt: 'Bada Bagh Cenotaphs', category: 'attractions' },
   { id: 14, src: '/images/khuri.webp', alt: 'Thar Desert Landscape', category: 'desert' },
   { id: 15, src: '/images/haveli.webp', alt: 'Nathmal Ki Haveli', category: 'attractions' },

@@ -16,7 +16,7 @@ export default function Destinations() {
           <div>
             <p className="text-[#D4A017] text-sm font-semibold uppercase tracking-widest mb-2">Explore Jaisalmer</p>
             <h1 className="text-4xl md:text-5xl font-bold text-white">Jaisalmer Attractions</h1>
-            <p className="text-white/70 mt-2 text-sm">Forts â€¢ Havelis â€¢ Sand Dunes â€¢ Temples â€¢ Villages</p>
+            <p className="text-white/70 mt-2 text-sm">Forts --‚¬ Havelis --‚¬ Sand Dunes --‚¬ Temples --‚¬ Villages</p>
           </div>
         </div>
       </div>
@@ -32,7 +32,7 @@ export default function Destinations() {
             <span className="text-[#D4A017] text-sm font-semibold uppercase tracking-widest">Tourist Attractions</span>
             <h2 className="text-3xl md:text-4xl font-bold text-[#101828] mt-2">Explore Jaisalmer Attractions</h2>
             <p className="text-gray-500 mt-3 max-w-2xl mx-auto">
-              From the magnificent Sonar Quila to the mystical Kuldhara Village and the golden Sam Sand Dunes â€” explore every corner of Jaisalmer with our expert local drivers.
+              From the magnificent Sonar Quila to the mystical Kuldhara Village and the golden Sam Sand Dunes --‚¬- explore every corner of Jaisalmer with our expert local drivers.
             </p>
           </motion.div>
 
@@ -49,7 +49,7 @@ export default function Destinations() {
                 <div className="relative h-52 overflow-hidden">
                   <img
                     src={image}
-                    alt={`${name} â€“ Jaisalmer`}
+                    alt={`${name} --‚¬-œ Jaisalmer`}
                     loading="lazy"
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   />

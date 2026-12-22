@@ -16,7 +16,7 @@ export default function Privacy() {
           <h2 className="text-xl font-bold text-[#101828]">Contact Us</h2>
           <p>If you have any questions about this Privacy Policy, please contact us at {COMPANY.email} or call {COMPANY.phone}.</p>
         </div>
-        <Link to="/" className="inline-block mt-8 text-[#D4A017] hover:underline">â† Back to Home</Link>
+        <Link to="/" className="inline-block mt-8 text-[#D4A017] hover:underline">&larr; Back to Home</Link>
       </div>
     </div>
   );

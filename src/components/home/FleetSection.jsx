@@ -55,7 +55,7 @@ export default function FleetSection() {
               <div className="relative h-52 overflow-hidden bg-[#F3E5CE]/10">
                 <img
                   src={image}
-                  alt={`${name} â€“ ${model}`}
+                  alt={`Jaisalmer location view for ${name} - ${model}`}
                   loading="lazy"
                   className="w-full h-full object-contain group-hover:scale-[1.06] transition-transform duration-700"
                 />

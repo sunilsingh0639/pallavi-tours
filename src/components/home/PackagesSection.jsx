@@ -17,7 +17,7 @@ export default function PackagesSection() {
           <span className="text-[#D4A017] text-sm font-semibold uppercase tracking-widest">Tour Packages</span>
           <h2 className="text-3xl md:text-4xl font-bold text-[#101828] mt-2">Jaisalmer Tour Packages</h2>
           <p className="text-gray-500 mt-3 max-w-xl mx-auto">
-            Handcrafted Jaisalmer sightseeing and desert tour packages for every traveller â€” from one-day trips to multi-day adventures.
+            Handcrafted Jaisalmer sightseeing and desert tour packages for every traveller --‚¬- from one-day trips to multi-day adventures.
           </p>
         </motion.div>
 
@@ -47,7 +47,7 @@ export default function PackagesSection() {
                 <h3 className="font-bold text-[#101828] mb-2 text-sm leading-tight">{name}</h3>
                 <div className="flex items-start gap-1 text-gray-500 text-xs mb-2">
                   <MapPin size={12} className="mt-0.5 shrink-0 text-[#D4A017]" />
-                  <span className="line-clamp-1">{destinations.join(' â€¢ ')}</span>
+                  <span className="line-clamp-1">{destinations.join(' --‚¬ ')}</span>
                 </div>
                 <div className="space-y-1 mb-3">
                   {highlights.slice(0, 2).map(h => (
